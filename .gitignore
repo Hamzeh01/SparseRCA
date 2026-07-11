@@ -2,6 +2,8 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
+.pytest_cache_local/
+.pytest_tmp/
 .mypy_cache/
 .ruff_cache/
 .coverage
@@ -18,5 +20,4 @@ SparseRCA_explanation.md
 *.pdf
 *.m4a
 AGENTS.md
-
 
