@@ -1,23 +1,57 @@
+# Python bytecode and native extensions
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+
+# Virtual environments and repository-local tooling
+.venv/
+venv/
+env/
+.tools/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Packaging and editable-install artifacts
+build/
+dist/
 *.egg-info/
+.eggs/
+
+# Tests, coverage, linting, and type-checking caches
 .pytest_cache/
 .pytest_cache_local/
 .pytest_tmp/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
 .mypy_cache/
 .ruff_cache/
-.coverage
-htmlcov/
-build/
-dist/
-.venv/
-.tools/
-artifacts/
+
+# Generated SparseRCA models, rankings, and demo datasets
+/artifacts/
+/examples/demo.jsonl
+/examples/demo_test.jsonl
+/examples/generated/
+
+# Notebook-generated state
+.ipynb_checkpoints/
+
+# Editors and operating systems
 .idea/
 .vscode/
-*.mp4
-SparseRCA_explanation.md
-*.pdf
-*.m4a
-AGENTS.md
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
 
+# Local research media used as source material, not package inputs
+/Finding_microservice_bugs_without_big_data.m4a
+/SparseRCA__Zero-Shot_Root_Cause_Analysis_in_Microservices.mp4
+/SparseRCA__Unsupervised_Root_Cause_Analysis_in_Sparse_Microservice_Testing_Traces__ISSRE24_Camera_Ready_.pdf
